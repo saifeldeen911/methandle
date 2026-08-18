@@ -1,0 +1,14 @@
+node_modules/
+dist/
+demo/shop/dist/
+.failure-matrix/
+.methandle/
+test-results/
+playwright-report/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+*.tgz
+*.har
+*.log
