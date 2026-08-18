@@ -6,11 +6,7 @@
 
 It is not a generic chaos framework, autonomous crawler, AI QA agent, Playwright replacement, or hosted testing service.
 
-## Demo
-
-<video src="https://github.com/saifeldeen911/methandle/raw/main/assets/methandle-alpha-demo.mp4" poster="https://github.com/saifeldeen911/methandle/raw/main/assets/methandle-alpha-demo-poster.png" autoplay loop muted playsinline controls width="100%"></video>
-
-<sub>23-second real VS Code and terminal run. <a href="https://github.com/saifeldeen911/methandle/raw/main/assets/methandle-alpha-demo.mp4">Open the MP4 directly</a>.</sub>
+https://github.com/user-attachments/assets/0b6d763c-e1cd-4415-b26d-9e0d4d74f539
 
 ## Quickstart
 
