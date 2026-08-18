@@ -39,6 +39,12 @@ npx methandle check ./checkout.journey.ts \
 
 The command runs one live baseline, records a local HAR, verifies strict replay, and only then runs the fault sweep. The default artifacts are written to `.methandle/`.
 
+## Demo
+
+Watch the 23-second alpha demo of the real journey file and terminal Failure Matrix:
+
+[Download or play the MP4 demo](https://github.com/saifeldeen911/methandle/raw/main/assets/methandle-alpha-demo.mp4)
+
 ## Failure Matrix
 
 The terminal result is organized by discovered dependency and injected fault:
