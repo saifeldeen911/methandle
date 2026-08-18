@@ -17,12 +17,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/saifeldeen911/mthandle.git"
+    "url": "git+https://github.com/saifeldeen911/methandle.git"
   },
   "bugs": {
-    "url": "https://github.com/saifeldeen911/mthandle/issues"
+    "url": "https://github.com/saifeldeen911/methandle/issues"
   },
-  "homepage": "https://github.com/saifeldeen911/mthandle#readme",
+  "homepage": "https://github.com/saifeldeen911/methandle#readme",
   "keywords": [
     "playwright",
     "frontend testing",

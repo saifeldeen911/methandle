@@ -28,7 +28,7 @@ export async function journey(page: Page) {
 ```
 
 The repository contains the same minimal shape at
-[`examples/checkout.journey.ts`](https://github.com/saifeldeen911/mthandle/blob/main/examples/checkout.journey.ts).
+[`examples/checkout.journey.ts`](https://github.com/saifeldeen911/methandle/blob/main/examples/checkout.journey.ts).
 
 Run it while the application server is available:
 
@@ -143,7 +143,7 @@ The current evidence supports an experimental OSS alpha, not a broad precision c
 - precision: 9 HTTP 500 findings remain ambiguous because the synthetic response body influenced the observed behavior; 0 confirmed external false positives were observed;
 - unsupported boundary: ACDC stopped at replay mismatch before mutation and produced no fault claim.
 
-Read the concise [validation report](https://github.com/saifeldeen911/mthandle/blob/main/docs/VALIDATION-RESULTS.md) and the detailed [M20 evidence](https://github.com/saifeldeen911/mthandle/blob/main/validation/m20-external-precision.md).
+Read the concise [validation report](https://github.com/saifeldeen911/methandle/blob/main/docs/VALIDATION-RESULTS.md) and the detailed [M20 evidence](https://github.com/saifeldeen911/methandle/blob/main/validation/m20-external-precision.md).
 
 ## Repository Demo
 
@@ -182,6 +182,6 @@ Run `npx methandle --help` for all options and artifact overrides.
 
 The current alpha deliberately does not add new faults, oracle rules, verdict semantics, generalized replay, cross-origin support, WebSocket/SSE support, Next.js/RSC reconstruction, HTML reporting, user-project CI integration, AI, or server lifecycle management. Those limitations are part of the validation experiment rather than promises of future behavior.
 
-More context is available in [the product definition](https://github.com/saifeldeen911/mthandle/blob/main/docs/PRODUCT.md), [the architecture](https://github.com/saifeldeen911/mthandle/blob/main/docs/ARCHITECTURE.md), [the validation plan](https://github.com/saifeldeen911/mthandle/blob/main/docs/VALIDATION.md), and [the decision log](https://github.com/saifeldeen911/mthandle/blob/main/docs/DECISIONS.md).
+More context is available in [the product definition](https://github.com/saifeldeen911/methandle/blob/main/docs/PRODUCT.md), [the architecture](https://github.com/saifeldeen911/methandle/blob/main/docs/ARCHITECTURE.md), [the validation plan](https://github.com/saifeldeen911/methandle/blob/main/docs/VALIDATION.md), and [the decision log](https://github.com/saifeldeen911/methandle/blob/main/docs/DECISIONS.md).
 
-See the [contribution guide](https://github.com/saifeldeen911/mthandle/blob/main/CONTRIBUTING.md) and [security policy](https://github.com/saifeldeen911/mthandle/blob/main/SECURITY.md) before sharing issues or artifacts.
+See the [contribution guide](https://github.com/saifeldeen911/methandle/blob/main/CONTRIBUTING.md) and [security policy](https://github.com/saifeldeen911/methandle/blob/main/SECURITY.md) before sharing issues or artifacts.
