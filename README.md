@@ -6,6 +6,12 @@
 
 It is not a generic chaos framework, autonomous crawler, AI QA agent, Playwright replacement, or hosted testing service.
 
+## Demo
+
+<video src="https://github.com/saifeldeen911/methandle/raw/main/assets/methandle-alpha-demo.mp4" poster="https://github.com/saifeldeen911/methandle/raw/main/assets/methandle-alpha-demo-poster.png" autoplay loop muted playsinline controls width="100%"></video>
+
+<sub>23-second real VS Code and terminal run. <a href="https://github.com/saifeldeen911/methandle/raw/main/assets/methandle-alpha-demo.mp4">Open the MP4 directly</a>.</sub>
+
 ## Quickstart
 
 Install the alpha in the application that owns the journey:
@@ -38,12 +44,6 @@ npx methandle check ./checkout.journey.ts \
 ```
 
 The command runs one live baseline, records a local HAR, verifies strict replay, and only then runs the fault sweep. The default artifacts are written to `.methandle/`.
-
-## Demo
-
-Watch the 23-second alpha demo of the real journey file and terminal Failure Matrix:
-
-[Download or play the MP4 demo](https://github.com/saifeldeen911/methandle/raw/main/assets/methandle-alpha-demo.mp4)
 
 ## Failure Matrix
 
